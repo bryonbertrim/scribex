@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Lora', serif;
+  --font-display: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  --color-cream: #FAF8F5;
+  --color-warm-white: #FFFDF9;
+  --color-warm-gray-50: #F7F5F2;
+  --color-warm-gray-100: #EDE9E3;
+  --color-warm-gray-200: #DDD7CE;
+  --color-warm-gray-300: #C4BAA8;
+  --color-warm-gray-400: #A69B88;
+  --color-warm-gray-500: #8A7E6B;
+  --color-warm-gray-600: #6E6455;
+  --color-warm-gray-700: #534B3F;
+  --color-warm-gray-800: #3A342C;
+  --color-warm-gray-900: #231F1A;
+
+  --color-accent: #6B5B4E;
+  --color-accent-light: #8B7B6E;
+  --color-accent-dark: #4B3B2E;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-cream);
+  color: var(--color-warm-gray-900);
+}
+
+.tiptap {
+  outline: none;
+  min-height: 400px;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--color-warm-gray-900);
+}
+
+.tiptap p {
+  margin-bottom: 0.75rem;
+}
+
+.tiptap h1 {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+  line-height: 1.3;
+}
+
+.tiptap h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  margin-top: 1.25rem;
+  line-height: 1.35;
+}
+
+.tiptap h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+
+.tiptap ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tiptap ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tiptap li {
+  margin-bottom: 0.25rem;
+}
+
+.tiptap blockquote {
+  border-left: 3px solid var(--color-warm-gray-300);
+  padding-left: 1rem;
+  margin-left: 0;
+  margin-bottom: 0.75rem;
+  font-style: italic;
+  color: var(--color-warm-gray-600);
+}
+
+.tiptap code {
+  background-color: var(--color-warm-gray-100);
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.tiptap pre {
+  background-color: var(--color-warm-gray-800);
+  color: var(--color-warm-gray-100);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.75rem;
+  overflow-x: auto;
+}
+
+.tiptap pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  color: var(--color-warm-gray-400);
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+.tiptap hr {
+  border: none;
+  border-top: 1px solid var(--color-warm-gray-200);
+  margin: 1.5rem 0;
+}
+
+.tiptap strong {
+  font-weight: 700;
+}
+
+.tiptap em {
+  font-style: italic;
+}
